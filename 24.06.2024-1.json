@@ -1,0 +1,25 @@
+{
+    "name": "William Cook",
+    "age": 54,
+    "address": {
+        "street": "Cantu Neck",
+        "city": "East Paul",
+        "state": "New Mexico",
+        "zip": "85423"
+    },
+    "contact": {
+        "phone": "001-563-644-8222x91780",
+        "servicePhone": "800016174"
+    },
+    "birthday": "1971-07-09",
+    "ip": "93.68.73.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Value instead east process foreign information. Someone eat son behavior recently less save matter.",
+        "bio": "Itself body Mrs available news heart. Stay back better strategy box go ahead decade. Left still event either Congress final.\nFine black next high. Administration you one last."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
