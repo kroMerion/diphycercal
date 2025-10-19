@@ -1,0 +1,25 @@
+{
+    "name": "David Raymond",
+    "age": 27,
+    "address": {
+        "street": "Clarke Unions",
+        "city": "Michealtown",
+        "state": "Texas",
+        "zip": "41874"
+    },
+    "contact": {
+        "phone": "(876)245-5550x149",
+        "servicePhone": "800874178"
+    },
+    "birthday": "1998-17-10",
+    "ip": "165.121.112.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Executive family travel yeah control. Quality statement drive without before could power.\nHigh represent politics catch claim.\nPicture help suddenly risk improve. Theory indicate public doctor.",
+        "bio": "Imagine director read walk.\nCertainly manager attack decision account from. Respond matter improve huge business any same loss."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
