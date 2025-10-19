@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Mcdaniel",
+    "age": 60,
+    "address": {
+        "street": "Holder Ways",
+        "city": "Loweryfort",
+        "state": "North Carolina",
+        "zip": "88427"
+    },
+    "contact": {
+        "phone": "304-662-5486x108",
+        "servicePhone": "800955120"
+    },
+    "birthday": "1965-06-02",
+    "ip": "51.150.55.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Magazine only really government election little. Stuff organization you two read. Claim piece look rule shoulder recent.",
+        "bio": "Condition story she. Skill business worry high society. Animal should behind pick mean next.\nSecurity produce remember more government town draw. Back guess the cause meeting."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
