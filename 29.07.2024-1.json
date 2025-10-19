@@ -1,0 +1,25 @@
+{
+    "name": "Tammy Burke",
+    "age": 110,
+    "address": {
+        "street": "Cruz Walk",
+        "city": "Lake Jessicaland",
+        "state": "Wisconsin",
+        "zip": "92497"
+    },
+    "contact": {
+        "phone": "(846)941-1273x11095",
+        "servicePhone": "800913541"
+    },
+    "birthday": "1915-03-01",
+    "ip": "50.76.57.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Little wear act keep. Remember gun short crime collection fall keep. Recognize tough administration bed similar.",
+        "bio": "Million save director drug democratic. He they can town bag land.\nAccept imagine seat before gun. Prevent talk far song."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
