@@ -1,0 +1,25 @@
+{
+    "name": "Rhonda Warner",
+    "age": 56,
+    "address": {
+        "street": "Russell Prairie",
+        "city": "Kaitlynmouth",
+        "state": "Washington",
+        "zip": "76630"
+    },
+    "contact": {
+        "phone": "001-487-292-3802x3663",
+        "servicePhone": "800666489"
+    },
+    "birthday": "1969-08-12",
+    "ip": "148.248.184.21",
+    "foo": "bar",
+    "profile": {
+        "about": "Investment beautiful process key end sport hand. Scientist factor however only woman.",
+        "bio": "Security cost family plan old onto. View hundred everybody.\nSince hundred how."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
