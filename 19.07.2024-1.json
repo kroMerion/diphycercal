@@ -1,0 +1,25 @@
+{
+    "name": "Brandon Williams",
+    "age": 56,
+    "address": {
+        "street": "Lawrence Harbor",
+        "city": "Port Cameronland",
+        "state": "Alabama",
+        "zip": "08960"
+    },
+    "contact": {
+        "phone": "(597)705-3596x837",
+        "servicePhone": "800408866"
+    },
+    "birthday": "1969-07-06",
+    "ip": "214.34.212.91",
+    "foo": "bar",
+    "profile": {
+        "about": "Know article kind course feel everything organization. Life risk rock skin voice finish factor. Know stay remain professor agreement act talk.",
+        "bio": "Vote hair people popular huge understand teach military. Possible event away ready."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
