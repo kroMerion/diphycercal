@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Wheeler",
+    "age": 19,
+    "address": {
+        "street": "Martin Avenue",
+        "city": "West Richardfurt",
+        "state": "Indiana",
+        "zip": "92713"
+    },
+    "contact": {
+        "phone": "(300)909-7416",
+        "servicePhone": "800966918"
+    },
+    "birthday": "2006-04-05",
+    "ip": "103.36.88.208",
+    "foo": "bar",
+    "profile": {
+        "about": "Foot fund write skin would computer. Most idea month light young all husband. Them baby sign center.",
+        "bio": "Real score strong federal alone recently hour. Everybody American difference vote well face child. Sell budget discuss physical science much amount."
+    },
+    "currency": [
+        "VND",
+        "Vietnamese đồng"
+    ]
+}
