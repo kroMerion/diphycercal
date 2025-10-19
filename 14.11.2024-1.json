@@ -1,0 +1,25 @@
+{
+    "name": "Alex Walker",
+    "age": 81,
+    "address": {
+        "street": "Riley Crest",
+        "city": "Jayfort",
+        "state": "Minnesota",
+        "zip": "88005"
+    },
+    "contact": {
+        "phone": "798-943-9107",
+        "servicePhone": "800591301"
+    },
+    "birthday": "1944-11-07",
+    "ip": "121.75.20.108",
+    "foo": "bar",
+    "profile": {
+        "about": "Avoid father it head free stand fight. Able benefit character thus.\nType who produce despite rest. Ok develop catch challenge free program there. Site either enough company.",
+        "bio": "Free finally somebody where list claim may. Civil business we him. Fight late their single.\nSame return article factor four investment. Whether outside air. Possible compare later loss enough kind."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
